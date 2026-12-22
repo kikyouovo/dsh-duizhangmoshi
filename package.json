@@ -13,7 +13,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/USER/dsh-session-steward.git"
+    "url": "https://github.com/kikyouovo/dsh-session-steward.git"
   },
   "main": "lib/index.js",
   "exports": {
@@ -36,6 +36,7 @@
   "files": [
     "lib",
     "python",
+    "rules",
     "cordis.patch.yml",
     "dsh-plugin.json",
     "README.md",
