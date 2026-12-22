@@ -1,6 +1,6 @@
 {
-  "name": "dsh-session-steward",
-  "version": "0.3.0",
+  "name": "@kikyouovo/dsh-session-steward",
+  "version": "0.4.0",
   "description": "队长调度：把已有项目会话收编到队长名下、带租约和回执派活，并支持两个会话之间带回来回的传话。",
   "type": "module",
   "license": "MIT",

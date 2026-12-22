@@ -1,8 +1,8 @@
 {
   "manifestVersion": "0.15",
-  "id": "dsh-session-steward",
-  "name": "dsh-session-steward",
-  "version": "0.3.0",
+  "id": "@kikyouovo/dsh-session-steward",
+  "name": "@kikyouovo/dsh-session-steward",
+  "version": "0.4.0",
   "license": "MIT",
   "facets": {
     "host": {
