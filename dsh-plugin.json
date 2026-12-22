@@ -1,0 +1,28 @@
+{
+  "manifestVersion": "0.15",
+  "id": "dsh-session-steward",
+  "name": "dsh-session-steward",
+  "version": "0.3.0",
+  "license": "MIT",
+  "facets": {
+    "host": {
+      "entry": "lib/index.js",
+      "apiVersion": "v1alpha1"
+    }
+  },
+  "permissions": [
+    {
+      "name": "dsh-session-steward.process.spawn",
+      "scope": "subprocess",
+      "reason": "调用本机的会话索引与认领注册表脚本（session_index.py / steward.py）。"
+    }
+  ],
+  "contributes": {
+    "x-display": [
+      {
+        "title": "dsh-session-steward",
+        "description": "队长调度：按项目收编会话、派活、跟踪回执，支持会话之间带回来回的传话。"
+      }
+    ]
+  }
+}

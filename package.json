@@ -1,0 +1,44 @@
+{
+  "name": "dsh-session-steward",
+  "version": "0.3.0",
+  "description": "队长调度：把已有项目会话收编到队长名下、带租约和回执派活，并支持两个会话之间带回来回的传话。",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "agent",
+    "orchestration",
+    "sessions"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/USER/dsh-session-steward.git"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib",
+    "python",
+    "cordis.patch.yml",
+    "dsh-plugin.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
