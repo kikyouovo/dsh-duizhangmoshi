@@ -1,4 +1,4 @@
-# @kikyouovo/dsh-session-steward
+# dsh-duizhangmoshi
 
 队长调度插件：把 DSH 里已有的项目会话收编到「队长」名下，带租约和回执派活，并支持两个会话之间带回来回的传话。
 
@@ -15,7 +15,7 @@
 从 GitHub 安装：
 
 ```sh
-dsh plugin --profile <profile> add git+https://github.com/kikyouovo/@kikyouovo/dsh-session-steward.git
+dsh plugin --profile <profile> add git+https://github.com/kikyouovo/dsh-duizhangmoshi.git
 ```
 
 或把仓库克隆到本地后用路径安装：
@@ -24,7 +24,7 @@ dsh plugin --profile <profile> add git+https://github.com/kikyouovo/@kikyouovo/d
 dsh plugin --profile <profile> add ./dsh-session-steward
 ```
 
-然后在 profile 的 bundles 里启用 `@kikyouovo/dsh-session-steward`。
+然后在 profile 的 bundles 里启用 `dsh-duizhangmoshi`。
 
 ## 队长规则（其它电脑同步）
 

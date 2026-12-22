@@ -1,8 +1,8 @@
 {
   "manifestVersion": "0.15",
-  "id": "@kikyouovo/dsh-session-steward",
-  "name": "@kikyouovo/dsh-session-steward",
-  "version": "0.4.0",
+  "id": "dsh-duizhangmoshi",
+  "name": "dsh-duizhangmoshi",
+  "version": "0.5.0",
   "license": "MIT",
   "facets": {
     "host": {
@@ -20,7 +20,7 @@
   "contributes": {
     "x-display": [
       {
-        "title": "dsh-session-steward",
+        "title": "dsh-duizhangmoshi",
         "description": "队长调度：按项目收编会话、派活、跟踪回执，支持会话之间带回来回的传话。"
       }
     ]
